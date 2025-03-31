@@ -1,0 +1,27 @@
+entity
+
+repo DOMAIN
+
+model
+
+repo DATA --> part 1
+
+apiService - retro
+
+repo DATA --> part 2
+
+usecase CORE
+
+usecase DOMAIN
+
+Bloc
+ -state
+ -event
+ -bloc
+
+main
+
+presentation
+
+
+
