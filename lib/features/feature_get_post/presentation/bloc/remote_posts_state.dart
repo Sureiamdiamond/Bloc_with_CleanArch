@@ -11,12 +11,12 @@ sealed class RemotePostsState extends Equatable {
 class RemotePostsInitial extends RemotePostsState {}
 
 class RemotePostsSuccess extends RemotePostsState {
-  // we should recive the data!
+  // we should receive the data!
   RemotePostsSuccess(List<PostEntities> posts) : super(posts: posts);
 }
 
 class RemotePostsFailed extends RemotePostsState {
-  // we should recive the Error!
+  // we should receive the Error!
 }
 
 class RemotePostsLoading extends RemotePostsState {}

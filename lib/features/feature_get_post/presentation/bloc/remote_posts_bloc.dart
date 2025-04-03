@@ -3,7 +3,6 @@ import 'package:clean_arc_with_bloc/features/feature_get_post/domain/entity/enti
 import 'package:clean_arc_with_bloc/features/feature_get_post/domain/usecase/get_post_usecase.dart';
 import 'package:dio/dio.dart';
 import 'package:equatable/equatable.dart';
-import 'package:meta/meta.dart';
 
 part 'remote_posts_event.dart';
 part 'remote_posts_state.dart';

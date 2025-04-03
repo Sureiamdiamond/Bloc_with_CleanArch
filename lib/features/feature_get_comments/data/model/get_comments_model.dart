@@ -1,5 +1,4 @@
 import 'package:clean_arc_with_bloc/features/feature_get_comments/domain/entity/get_comments_entity.dart';
-import 'package:clean_arc_with_bloc/features/feature_get_post/domain/entity/entities.dart';
 
 class GetCommentsModel extends GetCommentsEntities {
   GetCommentsModel({
